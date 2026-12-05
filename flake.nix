@@ -330,6 +330,17 @@
           inherit hyprland;
         };
       };
+      ueue = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        modules = [
+          deterministicFhsModule
+          ./hosts/ueue/system.nix
+          sops-nix.nixosModules.sops
+        ];
+        specialArgs = {
+          inherit hyprland;
+        };
+      };
       nixvader = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
