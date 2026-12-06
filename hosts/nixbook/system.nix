@@ -567,6 +567,7 @@ in
   boot = {
     loader = {
       systemd-boot.enable = true;
+      systemd-boot.memtest86.enable = true;
       efi.canTouchEfiVariables = true;
     };
     # v4l2loopback for virtual webcam support (OBS, conferencing apps)
